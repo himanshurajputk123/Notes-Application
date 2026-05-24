@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/notesFragment"
+            android:icon="@drawable/bulb"
+            android:title="Notes" />
+
+        <item
+            android:id="@+id/archiveFragment"
+            android:icon="@drawable/archive_icon"
+            android:title="Archive" />
+
+        <item
+            android:id="@+id/lockedFragment"
+            android:icon="@drawable/locked_note"
+            android:title="Locked Notes" />
+
+
+        <item android:title="Others">
+            <menu>
+
+                <item
+                    android:id="@+id/binFragment"
+                    android:icon="@drawable/bin_icon"
+                    android:title="Bin" />
+
+                <item
+                    android:id="@+id/settingsFragment"
+                    android:icon="@drawable/settings_icon"
+                    android:title="Settings" />
+
+                <item
+                    android:id="@+id/helpFeedbackFragment"
+                    android:icon="@drawable/help_icon"
+                    android:title="Help &amp; Feedback" />
+
+            </menu>
+
+        </item>
+
+    </group>
+</menu>

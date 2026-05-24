@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/logInFragment">
+
+    <fragment
+        android:id="@+id/logInFragment"
+        android:name="com.example.notesapplication.fragments.LogInFragment"
+        android:label="Login">
+
+        <action
+            android:id="@+id/action_login_to_signup"
+            app:destination="@id/signUpFragment" />
+
+        <action
+            android:id="@+id/action_login_to_notes"
+            app:destination="@id/notesFragment"
+            app:popUpTo="@id/logInFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.notesapplication.fragments.SignUpFragment"
+        android:label="Sign Up">
+
+        <action
+            android:id="@+id/action_signup_to_notes"
+            app:destination="@id/notesFragment"
+            app:popUpTo="@id/logInFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_signup_to_login"
+            app:destination="@id/logInFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.example.notesapplication.fragments.NotesFragment"
+        android:label="Notes">
+
+        <action
+            android:id="@+id/action_notesFragment_to_addNotesFragment"
+            app:destination="@id/addNotesFragment" />
+
+        <action
+            android:id="@+id/action_notes_to_profile"
+            app:destination="@id/profileFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/addNotesFragment"
+        android:name="com.example.notesapplication.fragments.AddNotesFragment"
+        android:label="Add Note">
+
+        <argument
+            android:name="note"
+            app:argType="com.example.notesapplication.models.Note"
+            app:nullable="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/archiveFragment"
+        android:name="com.example.notesapplication.fragments.ArchiveFragment"
+        android:label="Archive" />
+
+    <fragment
+        android:id="@+id/binFragment"
+        android:name="com.example.notesapplication.fragments.BinFragment"
+        android:label="Bin">
+
+        <action
+            android:id="@+id/action_binFragment_to_addNotesFragment"
+            app:destination="@id/addNotesFragment" />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.notesapplication.fragments.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/helpFeedbackFragment"
+        android:name="com.example.notesapplication.fragments.HelpFeedbackFragment"
+        android:label="Help &amp; Feedback" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.notesapplication.fragments.ProfileFragment"
+        android:label="Profile">
+
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/logInFragment"
+            app:popUpTo="@id/notesFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/archiveFragment"
+        android:name="com.example.notesapplication.fragments.ArchiveFragment"
+        android:label="Archive">
+
+        <action
+            android:id="@+id/action_archiveFragment_to_addNotesFragment"
+            app:destination="@id/addNotesFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/lockedFragment"
+        android:name="com.example.notesapplication.fragments.LockedFragment"
+        android:label="LockedFragment" />
+
+</navigation>

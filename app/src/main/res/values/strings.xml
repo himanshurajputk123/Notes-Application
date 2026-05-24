@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Notes Application</string>
+    <string name="add_notes_button">Add notes button</string>
+    <string name="add_note">Add Note</string>
+    <string name="image_of_a_empty_note">Image of a empty note</string>
+    <string name="no_notes_yet">No notes yet</string>
+    <string name="tap_to_create_your_first_note">Tap + to create your first note</string>
+    <string name="all_notes">All Notes</string>
+    <string name="search_your_notes">Search your notes</string>
+    <string name="search_icon">Search icon</string>
+    <string name="color_picker">color picker</string>
+    <string name="choose_color">Choose color</string>
+    <string name="want_to_logout">"Wants to logout?\nClick below "</string>
+    <string name="last_updated_on_23_apr">Last updated on: 23 Apr</string>
+    <string name="title">Title</string>
+    <string name="take_a_note">Take a note…</string>
+    <string name="options">Options</string>
+    <string name="appbar_scrolling_view_behavior">
+    com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior
+</string>
+    <string name="your_archived_notes_will_appear_here">Your Archived Notes \nwill appear here</string>
+</resources>
